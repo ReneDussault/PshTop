@@ -129,4 +129,5 @@ Start-PshTop -PerCore -GPU -Ram -Disk -MaxProcess 5
 
 ## License
 
-MIT (see `LICENSE.txt`)
+MIT (see `LICENSE`)
+
